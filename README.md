@@ -1,0 +1,45 @@
+# Kotlin Multiplatform (KMP) template
+An opinionated and pragmatic Kotlin Multiplatform template for building scalable modern apps with minimal effort.
+Inspired by https://github.com/android/nowinandroid.
+
+## Tech Stack
+
+## Overview
+
+### Build logic
+
+### Modularization
+
+### Architecture
+
+### Screen architecture 
+
+### Networking
+
+### Serialization
+
+### Local key-value storage
+
+### Local database
+
+### Locale & System info
+
+### BuildConfigProvider
+
+### Localization
+
+### Image loading
+
+### Logging
+
+### Coroutines Dispatchers
+
+### Cryptography
+
+### Permissions
+
+## Testing
+
+### Unit testing
+
+### Test fixtures

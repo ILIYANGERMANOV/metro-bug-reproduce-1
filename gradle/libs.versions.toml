@@ -1,0 +1,93 @@
+[versions]
+kotlin = "2.2.20"
+kotlinCoroutines = "1.10.2"
+kotlinDatetime = "0.6.1"
+kotlinImmutableCollections = "0.4.0"
+arrow = "2.1.0"
+strikt = "0.35.1"
+mockk = "1.14.6"
+googleTestParameterInjector = "1.19"
+turbine = "1.2.1"
+molecule = "2.1.0"
+benmanesGradleVersions = "0.53.0"
+agp = "8.12.2"
+androidTools = "31.12.2"
+compose = "1.8.2"
+androidActivityCompose = "1.12.0-alpha09"
+metro = "0.7.0"
+
+# region Android target
+min-sdk = "28"
+target-sdk = "36"
+version-name = "1.0.0"
+version-code = "1"
+# endregion
+
+[libraries]
+# region Kotlin
+kotlin-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinCoroutines" }
+kotlin-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinCoroutines" }
+kotlin-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "kotlinDatetime" }
+kotlin-immutable-collections = { module = "org.jetbrains.kotlinx:kotlinx-collections-immutable", version.ref = "kotlinImmutableCollections" }
+# endregion
+# region Core
+arrow-core = { module = "io.arrow-kt:arrow-core", version.ref = "arrow" }
+mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
+strikt-core = { module = "io.strikt:strikt-core", version.ref = "strikt" }
+strikt-arrow = { module = "io.strikt:strikt-arrow", version.ref = "strikt" }
+google-testParameterInjection = { module = "com.google.testparameterinjector:test-parameter-injector", version.ref = "googleTestParameterInjector" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+# endregion
+# region Compose
+molecule = { module = "app.cash.molecule:molecule-runtime", version.ref = "molecule" }
+# endregion
+# region Android
+android-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidActivityCompose" }
+# endregion
+# region DI
+metro-runtime = { module = "dev.zacsweers.metro:runtime", version.ref = "metro" }
+# endregion
+
+# Dependencies of the included build-logic
+kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+compose-compiler-gradlePlugin = { module = "org.jetbrains.kotlin.plugin.compose:org.jetbrains.kotlin.plugin.compose.gradle.plugin", version.ref = "kotlin" }
+compose-multiplatform-gradlePlugin = { module = "org.jetbrains.compose:org.jetbrains.compose.gradle.plugin", version.ref = "compose" }
+android-gradlePlugin = { module = "com.android.tools.build:gradle-api", version.ref = "agp" }
+metro-gradlePlugin = { module = "dev.zacsweers.metro:dev.zacsweers.metro.gradle.plugin", version.ref = "metro" }
+android-tools-common = { module = "com.android.tools:common", version.ref = "androidTools" }
+
+[bundles]
+
+
+[plugins]
+# region Kotlin
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+# endregion
+# region Compose
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
+# endregion
+# region Android
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+# endregion
+# region DI
+metro = { id = "dev.zacsweers.metro", version.ref = "metro" }
+# endregion
+# region Dev-exp
+benmanes-gradle-versions = { id = "com.github.ben-manes.versions", version.ref = "benmanesGradleVersions" }
+# endregion
+
+# Plugins defined by this project (our plugins)
+ivy-kotlin-jvm-pure = { id = "ivy.kotlin.jvm.pure" }
+ivy-kotlin-jvm = { id = "ivy.kotlin.jvm" }
+ivy-kotlin-multiplatform-library = { id = "ivy.kotlin.multiplatform.library" }
+ivy-kotlin-multiplatform-library-pure = { id = "ivy.kotlin.multiplatform.library.pure" }
+ivy-kotlin-multiplatform-application = { id = "ivy.kotlin.multiplatform.application" }
+ivy-compose-runtime = { id = "ivy.compose.runtime" }
+ivy-compose-ui = { id = "ivy.compose.ui" }
+ivy-di = { id = "ivy.di" }
+ivy-client-feature = { id = "ivy.client.feature" }
+ivy-client-feature-public = { id = "ivy.client.feature.public" }
